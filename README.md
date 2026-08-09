@@ -31,7 +31,7 @@ If you want to test the application on your own machine, follow these steps:
 Navigate to the backend directory, install the requirements, and start the server:
 `pip install -r requirements.txt`
 `uvicorn main:app --reload`
-*The backend will now be running at http://localhost:8000/docs*
+*The backend will now be running at http://16.171.196.221:8000/docs*
 
 ### 3. Set Up the Frontend (Streamlit)
 Open a new terminal window, ensure your requirements are installed, and launch the UI:
